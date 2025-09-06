@@ -1,0 +1,10 @@
+spring:
+  ai:
+    mcp:
+      server:
+        name: flight-mcp-server
+        type: SYNC
+        instructions: "MCP server for custom tools"
+        sse-message-endpoint: /mcp/messages
+        sse-endpoint: /mcp/sse
+
